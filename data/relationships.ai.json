@@ -1,0 +1,2522 @@
+[
+ {
+  "source": "attend-to",
+  "target": "attend-to-sb",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.95,
+  "explanation": "Same phrasal verb \"attend to\" with different objects: attend to sth = deal with a problem; attend to sb = look after or pay attention to a person."
+ },
+ {
+  "source": "derail",
+  "target": "derail-a-discussion",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.9,
+  "explanation": "Same verb \"derail\": the literal sense (a train leaving its rails) is the source of the figurative use with a discussion."
+ },
+ {
+  "source": "derail",
+  "target": "derail-sth",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.9,
+  "explanation": "Same verb \"derail\" (de- \"off\" + rail): the literal train sense underlies the figurative \"make sth go off course\"."
+ },
+ {
+  "source": "derail-a-discussion",
+  "target": "derail-sth",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.9,
+  "explanation": "Two figurative uses of the same verb \"derail\": knocking a discussion or a plan off its intended track."
+ },
+ {
+  "source": "consultant",
+  "target": "consult",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.97,
+  "explanation": "Consultant = consult + agent suffix -ant: the person whose advice others consult."
+ },
+ {
+  "source": "cutback",
+  "target": "cut-back-on",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.95,
+  "explanation": "The noun \"cutback\" is formed from the phrasal verb \"cut back (on)\" — the act or result of cutting back."
+ },
+ {
+  "source": "shanty-town",
+  "target": "shanty",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.95,
+  "explanation": "\"Shanty town\" is a compound built on \"shanty\": a settlement made of shanties."
+ },
+ {
+  "source": "political-turmoil",
+  "target": "turmoil",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.95,
+  "explanation": "\"Political turmoil\" is a collocation with \"turmoil\" as its head noun, narrowed to politics."
+ },
+ {
+  "source": "botany",
+  "target": "botanist",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.97,
+  "explanation": "Botanist = botany + agent suffix -ist: a person who studies botany."
+ },
+ {
+  "source": "deter",
+  "target": "undeterred",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.95,
+  "explanation": "Undeterred = un- + deter + -ed (past participle): not deterred."
+ },
+ {
+  "source": "propensity-for-doing",
+  "target": "propensity-to-do",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.95,
+  "explanation": "Same noun \"propensity\" with two complement patterns: \"for doing sth\" and \"to do sth\"."
+ },
+ {
+  "source": "strive-to-do",
+  "target": "strive-for",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.95,
+  "explanation": "Same verb \"strive\" with two patterns: \"strive to do sth\" (an action) and \"strive for sth\" (a goal)."
+ },
+ {
+  "source": "put-on-trial",
+  "target": "put-sth-on-trial",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.95,
+  "explanation": "Same expression \"put … on trial\", with a person (bring to court) or a thing (test it) as the object."
+ },
+ {
+  "source": "commission-to-do-commission",
+  "target": "be-commissioned",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.9,
+  "explanation": "The passive \"be commissioned\" comes from the verb \"commission\"; for ships and planes it means formally put into service."
+ },
+ {
+  "source": "flagrant",
+  "target": "flagrant-disregard",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.9,
+  "explanation": "\"Flagrant disregard\" is a collocation built on the adjective \"flagrant\"."
+ },
+ {
+  "source": "peculiar",
+  "target": "be-peculiar-to",
+  "category": "morphological",
+  "subtype": "variant",
+  "confidence": 0.85,
+  "explanation": "\"Be peculiar to sth/sb\" uses the adjective \"peculiar\" in its older sense \"belonging only to\", distinct from \"strange\"."
+ },
+ {
+  "source": "distress",
+  "target": "distress-call",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.85,
+  "explanation": "\"Distress call\" is a compound containing the noun \"distress\": a call made by someone in danger."
+ },
+ {
+  "source": "distress",
+  "target": "financial-distress",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.85,
+  "explanation": "\"Financial distress\" is a collocation with \"distress\" as its head noun, narrowed to money problems."
+ },
+ {
+  "source": "distress-call",
+  "target": "financial-distress",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.45,
+  "explanation": "Both expressions are built on the noun \"distress\", but with different meanings (a signal for help vs money trouble)."
+ },
+ {
+  "source": "intolerable",
+  "target": "intolerence",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.9,
+  "explanation": "Same root \"toler-\" (Latin tolerare, to bear): in- + toler + -able (adjective) vs in- + toler + -ance (noun)."
+ },
+ {
+  "source": "indignation",
+  "target": "dignity",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.7,
+  "explanation": "Indignation = in- (not) + Latin dignus \"worthy\", the same root as dignity; it is anger at something unworthy."
+ },
+ {
+  "source": "elaborate",
+  "target": "laborious",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.65,
+  "explanation": "Both come from Latin labor \"work\": e-labor-ate (worked out in detail) and labor-ious (needing much work)."
+ },
+ {
+  "source": "applaud",
+  "target": "plausible",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.55,
+  "explanation": "Both go back to Latin plaudere \"to clap\": applaud, and plausible (originally \"deserving applause\")."
+ },
+ {
+  "source": "retain",
+  "target": "untenable",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.5,
+  "explanation": "Both contain the Latin root ten- \"hold\": re-tain (hold back) and un-ten-able (cannot be held or defended)."
+ },
+ {
+  "source": "pathogen",
+  "target": "encephalopathies",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.75,
+  "explanation": "Both contain the Greek root path- \"suffering, disease\": patho-gen and encephalo-path-ies."
+ },
+ {
+  "source": "malady",
+  "target": "malignant-tumor",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.6,
+  "explanation": "Both begin with Latin mal- \"bad, ill\": mal-ady (an ill state) and mal-ignant (harmful by nature)."
+ },
+ {
+  "source": "intelligible",
+  "target": "legible",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.45,
+  "explanation": "Both trace back to Latin legere \"to read, pick out\": intel-lig-ible (inter + legere) and leg-ible."
+ },
+ {
+  "source": "oversight",
+  "target": "hindsight",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.6,
+  "explanation": "Both are compounds with \"sight\": over-sight (a mistake made by overlooking) and hind-sight (seeing in retrospect). Meanings differ."
+ },
+ {
+  "source": "pressing-need",
+  "target": "be-pressed-for-money-time",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.5,
+  "explanation": "Both use forms of the verb \"press\" figuratively for urgency: a pressing need; be pressed for money/time."
+ },
+ {
+  "source": "chronic-stress",
+  "target": "distress",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.45,
+  "explanation": "\"Stress\" developed historically as a shortened form of \"distress\", so chronic stress and distress share an origin."
+ },
+ {
+  "source": "attend-to-sb",
+  "target": "dance-attendance-on",
+  "category": "morphological",
+  "subtype": "derivation",
+  "confidence": 0.6,
+  "explanation": "\"Attendance\" is the noun of \"attend\": dance attendance on sb is an exaggerated form of attending to sb."
+ },
+ {
+  "source": "hotbed",
+  "target": "hotheaded",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.45,
+  "explanation": "Compounds with \"hot\" used figuratively: hot-bed (a place where trouble grows) and hot-headed (quick to anger)."
+ },
+ {
+  "source": "water-borne",
+  "target": "watershed",
+  "category": "morphological",
+  "subtype": "compound",
+  "confidence": 0.4,
+  "explanation": "Compounds with \"water\": water-borne (carried by water) and water-shed (a dividing ridge; figuratively a turning point). Meanings unrelated."
+ },
+ {
+  "source": "onlooker",
+  "target": "look-death-in-the-face",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.4,
+  "explanation": "\"Onlooker\" is formed from \"look on\" (+ -er); \"look death in the face\" uses the same verb \"look\". Meanings differ."
+ },
+ {
+  "source": "miscarriage",
+  "target": "carry-weight-with",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.35,
+  "explanation": "\"Miscarriage\" is formed from mis- + carry + -age (literally \"carrying wrongly\"); \"carry weight\" uses the same verb. Meanings are unrelated."
+ },
+ {
+  "source": "entrust-to",
+  "target": "betrothed",
+  "category": "morphological",
+  "subtype": "shared-root",
+  "confidence": 0.35,
+  "explanation": "En-trust and be-troth-ed both go back ultimately to the Germanic word family for \"faith, truth\"; the link is historical rather than transparent."
+ },
+ {
+  "source": "exacerbate",
+  "target": "exasperate",
+  "category": "morphological",
+  "subtype": "affix",
+  "confidence": 0.4,
+  "explanation": "Parallel formations with intensive ex-: ex-acerbate (Latin acerbus, harsh) and ex-asperate (asper, rough). The roots differ; the pair is often confused."
+ },
+ {
+  "source": "exacerbate",
+  "target": "exaggerate",
+  "category": "morphological",
+  "subtype": "affix",
+  "confidence": 0.3,
+  "explanation": "They share only the intensive prefix ex-: ex-acerbate (make worse) vs ex-aggerate (heap up, overstate). Different roots — a classic confusable pair."
+ },
+ {
+  "source": "exaggerate",
+  "target": "exasperate",
+  "category": "morphological",
+  "subtype": "affix",
+  "confidence": 0.3,
+  "explanation": "They share only the prefix ex-: ex-aggerate (overstate) vs ex-asperate (irritate). Different roots and meanings; often confused."
+ },
+ {
+  "source": "to-make-up-ones-mind",
+  "target": "be-in-two-minds",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.5,
+  "explanation": "Both idioms are built on the noun \"mind\": make up one's mind vs be in two minds."
+ },
+ {
+  "source": "to-get-ones-hand-full",
+  "target": "be-off-ones-hands",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.45,
+  "explanation": "Both idioms are built on \"hand(s)\": have one's hands full vs be off one's hands."
+ },
+ {
+  "source": "on-the-off-chance-that",
+  "target": "be-in-with-a-chance",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.5,
+  "explanation": "Both expressions are built on the noun \"chance\": on the off-chance vs be in with a chance."
+ },
+ {
+  "source": "dance-to-ones-tune",
+  "target": "dance-attendance-on",
+  "category": "morphological",
+  "subtype": "lexical",
+  "confidence": 0.5,
+  "explanation": "Both idioms use the verb \"dance\" metaphorically for behaving as someone else wishes."
+ },
+ {
+  "source": "intelligible",
+  "target": "legible",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both describe language that can be taken in: legible (can be read) vs intelligible (can be understood)."
+ },
+ {
+  "source": "intelligible",
+  "target": "discernible",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both mean \"able to be perceived\": intelligible (understood) and discernible (noticed, made out)."
+ },
+ {
+  "source": "legible",
+  "target": "discernible",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe something clear enough to perceive: legible (read) and discernible (detected)."
+ },
+ {
+  "source": "discernible",
+  "target": "make-out",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "\"Make out\" means to see, hear or understand with difficulty — to discern. Something discernible is something you can make out."
+ },
+ {
+  "source": "intelligible",
+  "target": "be-beyond-ones-comprehension",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.7,
+  "explanation": "Opposites: intelligible = can be understood; beyond one's comprehension = cannot be understood."
+ },
+ {
+  "source": "intelligible",
+  "target": "inscrutable",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.65,
+  "explanation": "Inscrutable (impossible to understand or interpret) is the opposite of intelligible."
+ },
+ {
+  "source": "baffling",
+  "target": "perplexing",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.9,
+  "explanation": "Near-synonyms: both mean confusing and hard to understand (baffling is slightly stronger)."
+ },
+ {
+  "source": "baffling",
+  "target": "inscrutable",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe something hard to understand; inscrutable suggests a mystery that cannot be read at all."
+ },
+ {
+  "source": "perplexing",
+  "target": "be-beyond-ones-comprehension",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Perplexing things can be beyond one's comprehension; both express a failure to understand."
+ },
+ {
+  "source": "felicitous",
+  "target": "articulate",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both describe clear, well-expressed language: felicitous (apt, well chosen) and articulate (fluent, clear)."
+ },
+ {
+  "source": "intelligible",
+  "target": "articulate",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "An articulate speaker produces intelligible speech: one describes the speaker, the other the result."
+ },
+ {
+  "source": "obfuscate",
+  "target": "perplexing",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "To obfuscate is to make something deliberately unclear — perplexing to others."
+ },
+ {
+  "source": "rarefied",
+  "target": "ivory-tower",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both evoke academic knowledge cut off from ordinary life: rarefied (esoteric) and ivory tower."
+ },
+ {
+  "source": "rarefied",
+  "target": "be-beyond-ones-comprehension",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Rarefied knowledge is often beyond ordinary people's comprehension."
+ },
+ {
+  "source": "to-make-up-ones-mind",
+  "target": "be-in-two-minds",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.75,
+  "explanation": "Opposite states: make up one's mind (decide) vs be in two minds (unable to decide)."
+ },
+ {
+  "source": "vacilitate-between-a-and-b",
+  "target": "be-in-two-minds",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Both describe indecision between two options: vacillate between A and B ≈ be in two minds."
+ },
+ {
+  "source": "vacilitate-between-a-and-b",
+  "target": "to-make-up-ones-mind",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Vacillating is the failure to make up one's mind."
+ },
+ {
+  "source": "deliberation",
+  "target": "ponder",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.8,
+  "explanation": "Both describe careful thought before a decision: deliberation (noun) and ponder (verb)."
+ },
+ {
+  "source": "dwell-on",
+  "target": "ponder",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both mean thinking about something at length; dwell on is negative (unable to let go), ponder is neutral."
+ },
+ {
+  "source": "falter",
+  "target": "lose-ones-nerve",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.75,
+  "explanation": "Both mean losing confidence or determination: falter and lose one's nerve."
+ },
+ {
+  "source": "falter",
+  "target": "vacilitate-between-a-and-b",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Faltering (wavering in resolve) and vacillating (wavering between options) both describe unsteadiness."
+ },
+ {
+  "source": "be-engrossed-in",
+  "target": "be-preocupied-with",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both describe a mind fully occupied: engrossed (absorbed with interest) and preoccupied (absorbed with worry)."
+ },
+ {
+  "source": "be-engrossed-in",
+  "target": "apply-oneself-in",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe concentrated attention: be engrossed in (absorbed) and apply oneself (make oneself focus)."
+ },
+ {
+  "source": "take-heed",
+  "target": "attend-to-sb",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both involve paying attention: take heed (listen carefully, mind a warning) and attend to sb."
+ },
+ {
+  "source": "be-preocupied-with",
+  "target": "dwell-on",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe thoughts stuck on one thing; dwell on emphasises past events."
+ },
+ {
+  "source": "be-transfixed",
+  "target": "be-engrossed-in",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both describe attention captured completely; transfixed is sudden and physical (frozen), engrossed is absorbed interest."
+ },
+ {
+  "source": "be-transfixed",
+  "target": "be-astounded-by",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe being stunned: transfixed (frozen to the spot) and astounded (greatly surprised)."
+ },
+ {
+  "source": "strenuous",
+  "target": "exertion",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.75,
+  "explanation": "Strenuous (needing great effort) commonly collocates with exertion — \"strenuous exertion\" is listed on the card."
+ },
+ {
+  "source": "strenuous",
+  "target": "laborious",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "Near-synonyms: both describe tasks needing much effort; laborious adds a sense of tedium."
+ },
+ {
+  "source": "exertion",
+  "target": "laborious",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "A laborious task demands exertion: the same idea as a noun vs an adjective."
+ },
+ {
+  "source": "strive-to-do",
+  "target": "apply-oneself-in",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both mean putting effort into something: strive to do sth and apply oneself."
+ },
+ {
+  "source": "strive-to-do",
+  "target": "exertion",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Striving involves exertion; both are about spending effort."
+ },
+ {
+  "source": "have-a-bash-at-doing",
+  "target": "undertake",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both mean taking on a task; have a bash at is informal and tentative, undertake is formal and committed."
+ },
+ {
+  "source": "weary",
+  "target": "slump",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Weariness often shows physically as slumping into a chair."
+ },
+ {
+  "source": "weary",
+  "target": "gaunt",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both can describe exhaustion; gaunt is the thin, worn look of someone worn down by hunger or illness."
+ },
+ {
+  "source": "weary",
+  "target": "respite",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "A respite is a welcome break from what makes you weary."
+ },
+ {
+  "source": "to-get-ones-hand-full",
+  "target": "be-pressed-for-money-time",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.75,
+  "explanation": "Both mean being very busy: have one's hands full and be pressed for time."
+ },
+ {
+  "source": "to-get-ones-hand-full",
+  "target": "be-off-ones-hands",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Contrast: hands full (burdened with tasks) vs off one's hands (no longer one's responsibility)."
+ },
+ {
+  "source": "wondrous",
+  "target": "marvelous",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Near-synonyms: wondrous and marvelous both mean inspiring wonder (the marvelous card gives \"= wonderful\")."
+ },
+ {
+  "source": "delightful",
+  "target": "marvelous",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both are positive evaluations: delightful (very pleasant) and marvelous (wonderful)."
+ },
+ {
+  "source": "intriguing",
+  "target": "tatalizing",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe something attractive that stirs curiosity or desire; tantalizing adds \"just out of reach\"."
+ },
+ {
+  "source": "savory",
+  "target": "intriguing",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "The card defines savory as \"hấp dẫn, thú vị\" — appealing and interesting, like intriguing."
+ },
+ {
+  "source": "staggering",
+  "target": "be-astounded-by",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.6,
+  "explanation": "Something staggering leaves people astounded: the cause (adjective) vs the reaction (phrase)."
+ },
+ {
+  "source": "staggering",
+  "target": "monumental",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe something enormous: staggering (shockingly large) and monumental (huge in scale)."
+ },
+ {
+  "source": "diminutive",
+  "target": "monumental",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Opposites in size: diminutive (very small) vs monumental (enormous)."
+ },
+ {
+  "source": "appalling",
+  "target": "diabolical",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both mean extremely bad (diabolical in its informal sense)."
+ },
+ {
+  "source": "appalling",
+  "target": "repulsive",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both express strong negative reactions: appalling (shockingly bad) and repulsive (disgusting)."
+ },
+ {
+  "source": "repulsive",
+  "target": "filthy",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both describe things that disgust; filthy is literally dirty (or obscene)."
+ },
+ {
+  "source": "intolerable",
+  "target": "appalling",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both describe what is unacceptably bad: intolerable (cannot be endured) and appalling."
+ },
+ {
+  "source": "intolerable",
+  "target": "permissible",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.6,
+  "explanation": "Opposites: intolerable (= unacceptable) vs permissible (acceptable, allowed)."
+ },
+ {
+  "source": "peculiar",
+  "target": "uncanny",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both mean strange in an unsettling way: peculiar and uncanny."
+ },
+ {
+  "source": "uncanny",
+  "target": "surreal",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe something eerily unreal: uncanny (strange, mysterious) and surreal (dreamlike)."
+ },
+ {
+  "source": "peculiar",
+  "target": "exotic",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both mean unusual; exotic adds foreign origin and appeal, peculiar suggests oddness."
+ },
+ {
+  "source": "uncanny",
+  "target": "bear-a-resemblance-to",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "The card notes uncanny can mean \"strikingly similar\" — it collocates with resemblance (\"an uncanny resemblance\")."
+ },
+ {
+  "source": "courteous",
+  "target": "chivalrous",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.75,
+  "explanation": "Both describe polite, considerate behaviour; chivalrous adds the knightly ideal of honour and gallantry."
+ },
+ {
+  "source": "courteous",
+  "target": "cheeky",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Contrast: courteous (respectful, polite) vs cheeky (playfully disrespectful)."
+ },
+ {
+  "source": "docile",
+  "target": "pushover",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe someone easily controlled: docile (meek, obedient) and a pushover (easy to persuade or bully)."
+ },
+ {
+  "source": "hotheaded",
+  "target": "cut-up-rough",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both are about losing one's temper: hotheaded (easily angered) and cut up rough (suddenly become angry)."
+ },
+ {
+  "source": "hotheaded",
+  "target": "livid",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "A hotheaded person is quick to become livid."
+ },
+ {
+  "source": "conscientious",
+  "target": "unscrupulous",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.6,
+  "explanation": "Moral opposites: conscientious (careful, guided by conscience) vs unscrupulous (without scruples)."
+ },
+ {
+  "source": "spontaneous",
+  "target": "blurt-out",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "Both describe unplanned expression: spontaneous (done without forethought) and blurt out (say without thinking)."
+ },
+ {
+  "source": "materialistic",
+  "target": "extravagant",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both concern attitudes to money: materialistic (valuing possessions) and extravagant (spending wastefully)."
+ },
+ {
+  "source": "fortuitous",
+  "target": "happenstance",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Both refer to chance occurrence: fortuitous (adjective) and happenstance (noun)."
+ },
+ {
+  "source": "on-the-off-chance-that",
+  "target": "be-in-with-a-chance",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both are about having a chance: on the off-chance (a slim hope) vs be in with a chance (a real chance)."
+ },
+ {
+  "source": "the-odds-are-against",
+  "target": "be-in-with-a-chance",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.7,
+  "explanation": "Opposite prospects: the odds are against sb vs sb is in with a chance."
+ },
+ {
+  "source": "on-the-off-chance-that",
+  "target": "the-odds-are-against",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both concern low probability: acting on the off-chance even when the odds are against you."
+ },
+ {
+  "source": "crackling",
+  "target": "crunching",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both are onomatopoeic sound adjectives: crackling (burning firewood) and crunching (chewing)."
+ },
+ {
+  "source": "vocalize",
+  "target": "blurt-out",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both are about voicing words; vocalize is deliberate, blurt out is impulsive."
+ },
+ {
+  "source": "vocalize",
+  "target": "make-it-known-that",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both mean expressing something openly: vocalize (voice your thoughts) and make it known that."
+ },
+ {
+  "source": "take-umbrage-at",
+  "target": "indignation",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both are about feeling offended by an insult or injustice: take umbrage at and indignation."
+ },
+ {
+  "source": "indignation",
+  "target": "livid",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Indignation is anger at injustice; livid means extremely angry."
+ },
+ {
+  "source": "cut-up-rough",
+  "target": "livid",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe sudden or extreme anger."
+ },
+ {
+  "source": "exasperate",
+  "target": "livid",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "To exasperate someone is to make them very annoyed — potentially livid."
+ },
+ {
+  "source": "dejection",
+  "target": "be-dismayed-by",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both describe disappointment and low spirits: dejection (noun) and be dismayed by (phrase)."
+ },
+ {
+  "source": "distress",
+  "target": "the-plight-of",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both refer to suffering and hardship; plight is the difficult situation, distress the feeling."
+ },
+ {
+  "source": "be-at-ones-wits-end",
+  "target": "distress",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Being at one's wit's end is a state of desperate distress."
+ },
+ {
+  "source": "lovesick",
+  "target": "dejection",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Lovesickness is a particular kind of dejection, caused by love."
+ },
+ {
+  "source": "deter",
+  "target": "hold-at-bay",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both mean preventing something from happening or coming closer: deter and hold at bay."
+ },
+ {
+  "source": "foil",
+  "target": "derail-sth",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both mean stopping a plan from succeeding: foil a plot; derail a plan."
+ },
+ {
+  "source": "impediment-to",
+  "target": "derail-sth",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "An impediment slows progress; derailing knocks it off course."
+ },
+ {
+  "source": "deter",
+  "target": "impediment-to",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both concern obstacles: deter (discourage from acting) and an impediment (a barrier)."
+ },
+ {
+  "source": "undeterred",
+  "target": "lose-ones-nerve",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Opposites: undeterred (not discouraged) vs lose one's nerve."
+ },
+ {
+  "source": "undeterred",
+  "target": "falter",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Opposites: undeterred (carrying on despite difficulty) vs falter (lose resolve)."
+ },
+ {
+  "source": "frown-upon",
+  "target": "condemn",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both express disapproval; condemn is stronger and more public than frown upon."
+ },
+ {
+  "source": "applaud",
+  "target": "condemn",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.6,
+  "explanation": "Opposites: applaud (strongly approve of) vs condemn (strongly disapprove of)."
+ },
+ {
+  "source": "applaud",
+  "target": "frown-upon",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Opposite attitudes: applaud vs frown upon."
+ },
+ {
+  "source": "critic",
+  "target": "condemn",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "A critic criticises; to condemn is the strongest form of criticism."
+ },
+ {
+  "source": "dismiss",
+  "target": "dispute",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both reject something: dismiss an idea (set it aside) vs dispute a claim (argue against it)."
+ },
+ {
+  "source": "dance-to-ones-tune",
+  "target": "dance-attendance-on",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both idioms describe subservience: doing what someone wants (dance to sb's tune) or fussing over them (dance attendance on sb)."
+ },
+ {
+  "source": "dance-to-ones-tune",
+  "target": "pushover",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "A pushover is the kind of person who dances to someone else's tune."
+ },
+ {
+  "source": "coax",
+  "target": "give-an-incentive-to-do",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both are ways of getting someone to act: coax (gentle persuasion) and give sb an incentive."
+ },
+ {
+  "source": "coax",
+  "target": "instill",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both describe gradual, gentle influence: coax (into action) and instill (ideas into the mind)."
+ },
+ {
+  "source": "give-in",
+  "target": "cede-to",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both mean yielding under pressure: give in (to demands) and cede (territory or rights)."
+ },
+ {
+  "source": "give-in",
+  "target": "pushover",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "A pushover gives in easily."
+ },
+ {
+  "source": "obsolete",
+  "target": "be-in-vogue",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.7,
+  "explanation": "Opposites: obsolete (no longer in use) vs be in vogue (fashionable right now)."
+ },
+ {
+  "source": "be-in-vogue",
+  "target": "mainstream",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both describe what is popular: in vogue (fashionable now) and mainstream (widely accepted)."
+ },
+ {
+  "source": "mainstream",
+  "target": "be-the-norm",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both describe what is usual and widely accepted: mainstream and be the norm."
+ },
+ {
+  "source": "be-in-vogue",
+  "target": "be-the-norm",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "What is in vogue can become the norm; vogue is fashion, the norm is standard practice."
+ },
+ {
+  "source": "be-in-circulation",
+  "target": "mainstream",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Things in circulation are widely spread and used, as mainstream things are."
+ },
+ {
+  "source": "the-beaten-track",
+  "target": "be-the-norm",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "The beaten track (figuratively) is the conventional way of doing things — the norm."
+ },
+ {
+  "source": "be-deficient-in",
+  "target": "be-devoid-of",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.8,
+  "explanation": "Both mean lacking something: be deficient in (not enough) and be devoid of (completely without)."
+ },
+ {
+  "source": "naught",
+  "target": "be-devoid-of",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Naught = nothing; be devoid of = having nothing of something."
+ },
+ {
+  "source": "proliferation-of",
+  "target": "spring-up",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe rapid increase or appearance: proliferation (noun) and spring up (phrasal verb)."
+ },
+ {
+  "source": "waft-waft",
+  "target": "radiate",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both describe something spreading outward through the air: radiate (heat, energy) and waft (a smell)."
+ },
+ {
+  "source": "deteriorate",
+  "target": "exacerbate",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.7,
+  "explanation": "Causative counterpart: deteriorate = become worse; exacerbate = make a bad situation worse."
+ },
+ {
+  "source": "insidious",
+  "target": "nagging",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both can describe ailments that persist and are hard to shake: insidious (creeping, unnoticed) and nagging (persistent)."
+ },
+ {
+  "source": "chronic-stress",
+  "target": "nagging",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Chronic means long-lasting, like a nagging pain or worry."
+ },
+ {
+  "source": "revitalize",
+  "target": "therapeutic",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both are about restoring vitality: revitalize (bring back to life) and therapeutic (restorative)."
+ },
+ {
+  "source": "retain",
+  "target": "perpetuate",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both mean keeping something in existence: retain (keep) and perpetuate (make it continue)."
+ },
+ {
+  "source": "retrieve-from",
+  "target": "retain",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Related but distinct: retrieve = get back what was lost; retain = keep it from being lost."
+ },
+ {
+  "source": "underpin",
+  "target": "be-a-tower-of-strength",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both are metaphors of support: underpin (support from below) and a tower of strength."
+ },
+ {
+  "source": "unwitting",
+  "target": "keep-in-the-dark-about",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Someone kept in the dark may become an unwitting participant."
+ },
+ {
+  "source": "unwitting",
+  "target": "ignorant",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.45,
+  "explanation": "Both describe lack of awareness: unwitting (unaware in the moment) and ignorant (lacking knowledge)."
+ },
+ {
+  "source": "be-poised-to-do",
+  "target": "keep-ones-powder-dry",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "Both concern readiness: be poised to (ready to act now) vs keep one's powder dry (ready, but waiting)."
+ },
+ {
+  "source": "be-poised-to-do",
+  "target": "be-afoot",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both describe something about to happen: be poised to (ready) and be afoot (being prepared)."
+ },
+ {
+  "source": "have-to-hand-it-to",
+  "target": "applaud",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both acknowledge merit: have to hand it to sb (admit they did well) and applaud."
+ },
+ {
+  "source": "turn-ones-back-on",
+  "target": "go-back-on-ones-promise-word",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both describe betraying someone's trust: turning your back on them, or going back on your word."
+ },
+ {
+  "source": "turn-ones-back-on",
+  "target": "wouldnt-touch-with-a-bargepole",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both reject someone: turn one's back on sb / wouldn't touch them with a bargepole."
+ },
+ {
+  "source": "perilous",
+  "target": "high-stakes",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe dangerous or risky situations: perilous and high-stakes."
+ },
+ {
+  "source": "perilous",
+  "target": "come-to-harm",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Perilous situations are those in which one may come to harm."
+ },
+ {
+  "source": "look-death-in-the-face",
+  "target": "perilous",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Looking death in the face is the extreme of a perilous experience."
+ },
+ {
+  "source": "get-ones-snouts-in-the-trough",
+  "target": "unscrupulous",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe greed without scruples: get one's snouts in the trough and unscrupulous."
+ },
+ {
+  "source": "devise",
+  "target": "ploy",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "A ploy is a scheme that someone devises."
+ },
+ {
+  "source": "be-wary-of",
+  "target": "be-on-ones-guard",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Both mean being alert to danger or deception: be wary of and be on one's guard."
+ },
+ {
+  "source": "be-eager-to-do",
+  "target": "be-desirious-of-doing",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both express wanting something: be eager to (excited to) and be desirous of (formal: wanting)."
+ },
+ {
+  "source": "be-desirious-of-doing",
+  "target": "have-a-penchant-for",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both express desire or liking: be desirous of and have a penchant for."
+ },
+ {
+  "source": "erudite",
+  "target": "ignorant",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.8,
+  "explanation": "Opposites: erudite (very learned) vs ignorant (lacking knowledge)."
+ },
+ {
+  "source": "erudite",
+  "target": "expertise",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both concern deep knowledge: erudite (learned) and expertise (specialist skill)."
+ },
+ {
+  "source": "ignorant",
+  "target": "innumeracy",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Innumeracy is a specific kind of ignorance — of mathematics."
+ },
+ {
+  "source": "probe-into",
+  "target": "cursory",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Contrast: probe into (investigate deeply) vs cursory (superficial, hasty)."
+ },
+ {
+  "source": "be-taken-off-the-table",
+  "target": "be-shelved",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both mean no longer being considered or pursued: be taken off the table and be shelved."
+ },
+ {
+  "source": "fly-in-the-face-of",
+  "target": "diametrically-opposite",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both express total opposition: fly in the face of sth and diametrically opposite."
+ },
+ {
+  "source": "latch-onto",
+  "target": "cling-to-ones-conviction",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both mean holding on firmly: latch onto (seize an idea) and cling to (a conviction)."
+ },
+ {
+  "source": "serviceable",
+  "target": "utilitarian",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both put function before form: serviceable (usable, adequate) and utilitarian (designed for use)."
+ },
+ {
+  "source": "makeshift",
+  "target": "serviceable",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both mean adequate for now though not ideal: makeshift (a temporary substitute) and serviceable."
+ },
+ {
+  "source": "sidekick",
+  "target": "supporting-actor",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both refer to a secondary, supporting role: sidekick (companion) and supporting actor."
+ },
+ {
+  "source": "granary",
+  "target": "be-stockpiled",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "A granary is where grain is stockpiled."
+ },
+ {
+  "source": "provision",
+  "target": "be-stockpiled",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Provisions (supplies of food) are what gets stockpiled."
+ },
+ {
+  "source": "granary",
+  "target": "provision",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "A granary stores grain — a community's provisions."
+ },
+ {
+  "source": "decadent",
+  "target": "extravagant",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe self-indulgent excess: decadent (morally indulgent) and extravagant (lavish, wasteful)."
+ },
+ {
+  "source": "puritanical",
+  "target": "decadent",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.65,
+  "explanation": "Opposites: puritanical (strict, against pleasure) vs decadent (pleasure-seeking)."
+ },
+ {
+  "source": "puritanical",
+  "target": "extravagant",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Puritanical attitudes reject the luxury and excess that extravagant describes."
+ },
+ {
+  "source": "puritanical",
+  "target": "temperance",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both involve restraining desire: temperance (moderation) and puritanical (strictly against indulgence)."
+ },
+ {
+  "source": "be-hard-on",
+  "target": "puritanical",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both describe strictness: be hard on sb (strict with a person) and puritanical (strict morally)."
+ },
+ {
+  "source": "tasteful",
+  "target": "ostentatious",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Opposites: tasteful (restrained, in good taste) vs ostentatious (showy)."
+ },
+ {
+  "source": "ostentatious",
+  "target": "extravagant",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both describe showy excess: ostentatious (meant to impress) and extravagant (lavish)."
+ },
+ {
+  "source": "inclination",
+  "target": "predisposition",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "Near-synonyms: both mean a natural tendency; predisposition suggests an existing susceptibility."
+ },
+ {
+  "source": "inclination",
+  "target": "propensity-for-doing",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "Near-synonyms: inclination and propensity both mean a tendency to do something."
+ },
+ {
+  "source": "predisposition",
+  "target": "propensity-to-do",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.75,
+  "explanation": "Both mean a tendency to behave in a certain way; predisposition implies it is built in."
+ },
+ {
+  "source": "have-a-penchant-for",
+  "target": "inclination",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both express being drawn to something: a penchant is a strong liking, an inclination a tendency or desire."
+ },
+ {
+  "source": "propensity-for-doing",
+  "target": "have-a-penchant-for",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both express a habitual leaning: a propensity for doing sth vs a penchant for doing sth."
+ },
+ {
+  "source": "an-impulse-to-do",
+  "target": "inclination",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "An impulse is a sudden urge; an inclination is a steadier tendency."
+ },
+ {
+  "source": "an-impulse-to-do",
+  "target": "spontaneous",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Spontaneous actions follow sudden impulses."
+ },
+ {
+  "source": "watershed",
+  "target": "pivot-to-doing",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both concern a change of direction: a watershed (turning point) and pivot (switch to something new)."
+ },
+ {
+  "source": "come-off",
+  "target": "make-the-cut",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.5,
+  "explanation": "Both mean succeeding: come off (happen as planned) and make the cut (meet the standard)."
+ },
+ {
+  "source": "extensively",
+  "target": "the-full-scope-of",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both concern breadth: extensively (over a wide area) and the full scope of sth."
+ },
+ {
+  "source": "a-wide-array-of",
+  "target": "extensively",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both convey range: a wide array of (many kinds) and extensively (widely)."
+ },
+ {
+  "source": "draw-out",
+  "target": "truncate",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.7,
+  "explanation": "Opposites: draw out (make last longer) vs truncate (cut short)."
+ },
+ {
+  "source": "truncate",
+  "target": "cutback",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.4,
+  "explanation": "Both mean reducing: truncate (shorten) and a cutback (a reduction)."
+ },
+ {
+  "source": "cogent",
+  "target": "plausible",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both describe convincing arguments; cogent is stronger (compelling), plausible means seemingly reasonable."
+ },
+ {
+  "source": "untenable",
+  "target": "cogent",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.65,
+  "explanation": "Opposites: an untenable argument cannot be defended; a cogent one is compelling."
+ },
+ {
+  "source": "untenable",
+  "target": "plausible",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.55,
+  "explanation": "Contrast: plausible (seems reasonable) vs untenable (cannot be maintained)."
+ },
+ {
+  "source": "see-eye-to-eye-with-on",
+  "target": "have-a-difference-of-opinion",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.8,
+  "explanation": "Opposites: see eye to eye (agree) vs have a difference of opinion."
+ },
+ {
+  "source": "have-a-difference-of-opinion",
+  "target": "dissonance",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both describe disagreement; dissonance is a formal word for a lack of agreement."
+ },
+ {
+  "source": "bicker",
+  "target": "dispute",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both involve arguing; bicker is about trivial matters, dispute is a more formal disagreement."
+ },
+ {
+  "source": "bicker",
+  "target": "have-a-difference-of-opinion",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Bickering is a petty expression of a difference of opinion."
+ },
+ {
+  "source": "dispute",
+  "target": "contentious",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "A contentious issue is one that people dispute."
+ },
+ {
+  "source": "contentious",
+  "target": "skirt-around",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "People skirt around contentious topics."
+ },
+ {
+  "source": "publicize",
+  "target": "make-it-known-that",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "Both mean making information known publicly: publicize and make it known that."
+ },
+ {
+  "source": "keep-in-the-dark-about",
+  "target": "make-it-known-that",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.6,
+  "explanation": "Opposites: keep sb in the dark (deliberately not inform) vs make it known."
+ },
+ {
+  "source": "paper-over",
+  "target": "play-down",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.7,
+  "explanation": "Both mean making a problem seem smaller: paper over (hide it) and play down (minimise it)."
+ },
+ {
+  "source": "skirt-around",
+  "target": "paper-over",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both avoid dealing with a problem: skirt around (avoid mentioning) and paper over (conceal)."
+ },
+ {
+  "source": "obfuscate",
+  "target": "keep-in-the-dark-about",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Both withhold clarity: obfuscate (make deliberately unclear) and keep sb in the dark."
+ },
+ {
+  "source": "embellish",
+  "target": "exaggerate",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Both mean making something seem more than it is: embellish (add details) and exaggerate."
+ },
+ {
+  "source": "exaggerate",
+  "target": "play-down",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.8,
+  "explanation": "Opposites: exaggerate (overstate) vs play down (understate)."
+ },
+ {
+  "source": "covert",
+  "target": "publicize",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Opposites: covert (kept secret) vs publicize (make public)."
+ },
+ {
+  "source": "covert",
+  "target": "keep-in-the-dark-about",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both involve secrecy: covert operations keep people in the dark."
+ },
+ {
+  "source": "defection",
+  "target": "desert-the-army",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.85,
+  "explanation": "Defection is the act; \"desert the army\" is its military form (soldiers abandoning their side)."
+ },
+ {
+  "source": "dispatch",
+  "target": "massacre",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.55,
+  "explanation": "Both can mean killing: dispatch (kill quickly) and massacre (kill many people brutally)."
+ },
+ {
+  "source": "cede-to",
+  "target": "dispossess-of",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Two sides of losing possession: cede (give up) and dispossess sb of (take away from them)."
+ },
+ {
+  "source": "commission-to-do-commission",
+  "target": "entrust-to",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both mean assigning something to someone: commission (give a task) and entrust (give into someone's care)."
+ },
+ {
+  "source": "miscarriage",
+  "target": "abortion",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.65,
+  "explanation": "Closely related medical concepts: both end a pregnancy — a miscarriage spontaneously, an abortion deliberately."
+ },
+ {
+  "source": "artery",
+  "target": "vein",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.8,
+  "explanation": "Co-hyponyms: both are blood vessels — arteries carry blood away from the heart, veins carry it back."
+ },
+ {
+  "source": "opium",
+  "target": "narcotic",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.8,
+  "explanation": "Opium is a narcotic: a specific instance of the broader category."
+ },
+ {
+  "source": "rodent",
+  "target": "prairie-dog",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.85,
+  "explanation": "A prairie dog is a rodent (a burrowing ground squirrel)."
+ },
+ {
+  "source": "clientele",
+  "target": "patron",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.8,
+  "explanation": "Both refer to regular customers: a patron (one person) and clientele (the whole group)."
+ },
+ {
+  "source": "be-frequented",
+  "target": "patron",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Patrons are the people by whom a place is frequented."
+ },
+ {
+  "source": "culprit",
+  "target": "be-to-blame-for",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both identify who is responsible for wrongdoing: the culprit and be to blame for."
+ },
+ {
+  "source": "culprit",
+  "target": "allegation",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "An allegation points to a suspected culprit."
+ },
+ {
+  "source": "residue",
+  "target": "byproduct",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.6,
+  "explanation": "Both refer to what remains from a process: residue (what is left over) and byproduct (a secondary product)."
+ },
+ {
+  "source": "glossy",
+  "target": "enamal",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Enamel is a hard, glossy coating — the card itself notes \"lớp phủ bóng\"."
+ },
+ {
+  "source": "directive",
+  "target": "advisory",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.55,
+  "explanation": "Both are official communications: a directive instructs, an advisory recommends."
+ },
+ {
+  "source": "ultimatum",
+  "target": "directive",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both are authoritative demands; an ultimatum adds consequences for refusal."
+ },
+ {
+  "source": "bigotry",
+  "target": "intolerence",
+  "category": "semantic",
+  "subtype": "synonym",
+  "confidence": 0.8,
+  "explanation": "Both describe hostility toward people who are different: bigotry and intolerance."
+ },
+ {
+  "source": "perpetuate",
+  "target": "bigotry",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.5,
+  "explanation": "Prejudice and bigotry are typical things that get perpetuated (the card mentions perpetuating prejudice)."
+ },
+ {
+  "source": "be-pressed-for-money-time",
+  "target": "financial-distress",
+  "category": "semantic",
+  "subtype": "near-synonym",
+  "confidence": 0.65,
+  "explanation": "Both describe a lack of money: be pressed for money and financial distress."
+ },
+ {
+  "source": "go-back-on-ones-promise-word",
+  "target": "fidelity",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.5,
+  "explanation": "Contrast: going back on one's word breaks faith; fidelity is keeping faith."
+ },
+ {
+  "source": "be-outdone",
+  "target": "stay-keep-one-jump-ahead-of",
+  "category": "semantic",
+  "subtype": "antonym",
+  "confidence": 0.45,
+  "explanation": "Contrast: staying one jump ahead of sb means not being outdone by them."
+ },
+ {
+  "source": "treat-oneself-to",
+  "target": "gorge-oneself-on",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both describe self-indulgence with a reflexive verb; treat oneself is positive, gorge oneself is excessive."
+ },
+ {
+  "source": "partake",
+  "target": "mingle",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both involve joining in with others: partake (participate) and mingle (socialize)."
+ },
+ {
+  "source": "hover",
+  "target": "loom-over",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "Both describe something positioned above; loom over adds menace."
+ },
+ {
+  "source": "potent",
+  "target": "intoxicating",
+  "category": "semantic",
+  "subtype": "related",
+  "confidence": 0.45,
+  "explanation": "A potent (strong, highly concentrated) drink is intoxicating."
+ },
+ {
+  "source": "pathogen",
+  "target": "water-borne",
+  "category": "topical",
+  "confidence": 0.85,
+  "explanation": "Infectious disease: water-borne diseases are caused by pathogens carried in water."
+ },
+ {
+  "source": "sanitation",
+  "target": "water-borne",
+  "category": "topical",
+  "confidence": 0.65,
+  "explanation": "Public health: poor sanitation is the main cause of water-borne disease."
+ },
+ {
+  "source": "sanitation",
+  "target": "pathogen",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Public health: sanitation stops pathogens from spreading."
+ },
+ {
+  "source": "sanitation",
+  "target": "fecal",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Public health: sanitation deals with fecal contamination."
+ },
+ {
+  "source": "pathogen",
+  "target": "transmissible",
+  "category": "topical",
+  "confidence": 0.7,
+  "explanation": "Infectious disease: pathogens cause transmissible diseases."
+ },
+ {
+  "source": "water-borne",
+  "target": "transmissible",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Disease transmission: water-borne is one route by which a disease is transmissible."
+ },
+ {
+  "source": "transmissible",
+  "target": "encephalopathies",
+  "category": "topical",
+  "confidence": 0.75,
+  "explanation": "Prion disease: these conditions are known as transmissible spongiform encephalopathies."
+ },
+ {
+  "source": "neurodegenerative",
+  "target": "encephalopathies",
+  "category": "topical",
+  "confidence": 0.75,
+  "explanation": "Neurology: encephalopathies (brain diseases) include neurodegenerative conditions."
+ },
+ {
+  "source": "transmissible",
+  "target": "neurodegenerative",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Prion disease: both words describe conditions such as CJD — transmissible and neurodegenerative."
+ },
+ {
+  "source": "malady",
+  "target": "insidious",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Illness: insidious often describes a malady that develops slowly and unnoticed."
+ },
+ {
+  "source": "malignant-tumor",
+  "target": "insidious",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Cancer: a malignant tumour can be insidious, growing undetected."
+ },
+ {
+  "source": "malady",
+  "target": "debilitating",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Illness: a debilitating malady severely weakens the patient."
+ },
+ {
+  "source": "oral",
+  "target": "enamal",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Dentistry: enamel is the coating of the teeth in the oral cavity."
+ },
+ {
+  "source": "enamal",
+  "target": "cavity",
+  "category": "topical",
+  "confidence": 0.7,
+  "explanation": "Dentistry: tooth decay erodes enamel and forms cavities."
+ },
+ {
+  "source": "oral",
+  "target": "cavity",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Dentistry: cavities are an oral health problem."
+ },
+ {
+  "source": "chronic-stress",
+  "target": "debilitating",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Health: chronic stress can be debilitating."
+ },
+ {
+  "source": "casualty-ward",
+  "target": "come-to-harm",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Emergency medicine: people who come to harm end up in the casualty ward."
+ },
+ {
+  "source": "druggist",
+  "target": "narcotic",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Pharmacy: a druggist (pharmacist) dispenses drugs, including narcotic painkillers."
+ },
+ {
+  "source": "therapeutic",
+  "target": "druggist",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Pharmacy: druggists sell therapeutic remedies."
+ },
+ {
+  "source": "cell-membrane",
+  "target": "metabolism",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Cell biology: metabolism takes place in cells bounded by the cell membrane."
+ },
+ {
+  "source": "gnaw-at",
+  "target": "rodent",
+  "category": "topical",
+  "confidence": 0.8,
+  "explanation": "Animals: gnawing is the defining behaviour of rodents."
+ },
+ {
+  "source": "rodent",
+  "target": "granary",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Pests and food stores: rodents infest granaries and eat stored grain."
+ },
+ {
+  "source": "rodent",
+  "target": "scourge",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Pests: rodents have long been a scourge of grain stores."
+ },
+ {
+  "source": "rodent",
+  "target": "vertebrate",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Zoology: rodents are vertebrates (mammals)."
+ },
+ {
+  "source": "omnivore",
+  "target": "rodent",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Zoology: many rodents are omnivores."
+ },
+ {
+  "source": "nuzzle",
+  "target": "groom",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Animal behaviour: nuzzling and grooming are both forms of affectionate animal contact."
+ },
+ {
+  "source": "plumage",
+  "target": "incubate",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Birds: plumage (feathers) and incubation (sitting on eggs)."
+ },
+ {
+  "source": "plumage",
+  "target": "pigment",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Birds: pigments give plumage its colours."
+ },
+ {
+  "source": "pollinator",
+  "target": "botany",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Plant science: pollinators are central to botany."
+ },
+ {
+  "source": "pollinator",
+  "target": "botanist",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Plant science: botanists study pollinators and plant reproduction."
+ },
+ {
+  "source": "tectonics",
+  "target": "displacement",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Geology: plate tectonics involves the displacement of the Earth's crust."
+ },
+ {
+  "source": "tectonics",
+  "target": "subterranean",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Geology: tectonics studies the structure beneath the Earth's surface."
+ },
+ {
+  "source": "intoxicating",
+  "target": "spirit",
+  "category": "topical",
+  "confidence": 0.65,
+  "explanation": "Alcohol: spirits (strong liquor) are intoxicating."
+ },
+ {
+  "source": "temperance",
+  "target": "spirit",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Alcohol: the temperance movement campaigned against drinking spirits."
+ },
+ {
+  "source": "saloon",
+  "target": "spirit",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Alcohol: saloons served spirits in the American West."
+ },
+ {
+  "source": "temperance",
+  "target": "saloon",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "History of alcohol: the temperance movement targeted saloons."
+ },
+ {
+  "source": "opium",
+  "target": "smuggle",
+  "category": "topical",
+  "confidence": 0.7,
+  "explanation": "Opium trade: opium was smuggled into China in the 19th century (the Opium Wars)."
+ },
+ {
+  "source": "porcelain",
+  "target": "shipment-of",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "China trade: porcelain was shipped west in huge export shipments."
+ },
+ {
+  "source": "porcelain",
+  "target": "opium",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "China trade: opium and porcelain were key goods in 19th-century trade with China."
+ },
+ {
+  "source": "shipment-of",
+  "target": "smuggle",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Trade: smuggling moves illegal shipments."
+ },
+ {
+  "source": "lucrative",
+  "target": "opium",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Opium trade: the trade was extremely lucrative."
+ },
+ {
+  "source": "cede-to",
+  "target": "opium",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Opium Wars: after the First Opium War, Hong Kong was ceded to Britain."
+ },
+ {
+  "source": "covert",
+  "target": "smuggle",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Secrecy and crime: smuggling is covert by nature."
+ },
+ {
+  "source": "subjugate",
+  "target": "massacre",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Conquest: subjugating peoples has often involved massacres."
+ },
+ {
+  "source": "subjugate",
+  "target": "cede-to",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Conquest: subjugated nations are often forced to cede territory."
+ },
+ {
+  "source": "naval",
+  "target": "be-commissioned",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Navy: naval ships are \"commissioned\" into service."
+ },
+ {
+  "source": "delegation",
+  "target": "ultimatum",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Diplomacy: delegations negotiate; ultimatums end negotiations."
+ },
+ {
+  "source": "delegation",
+  "target": "be-taken-off-the-table",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Negotiation: delegations take options off the table."
+ },
+ {
+  "source": "petition",
+  "target": "demonstrator",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Civic protest: petitions and demonstrators are both ways citizens press demands."
+ },
+ {
+  "source": "demonstrator",
+  "target": "political-turmoil",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Politics: demonstrators are a common sight in political turmoil."
+ },
+ {
+  "source": "demonstrator",
+  "target": "onlooker",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Protests: onlookers watch demonstrators without taking part."
+ },
+ {
+  "source": "put-on-trial",
+  "target": "deem",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Courtroom: after sb is put on trial, the judge deems their actions unacceptable (the card's example)."
+ },
+ {
+  "source": "allegation",
+  "target": "put-on-trial",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Justice: allegations can lead to someone being put on trial."
+ },
+ {
+  "source": "culprit",
+  "target": "put-on-trial",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Justice: the culprit is the one who should be put on trial."
+ },
+ {
+  "source": "celluloid",
+  "target": "supporting-actor",
+  "category": "topical",
+  "confidence": 0.6,
+  "explanation": "Cinema: celluloid (film) and the supporting actor."
+ },
+ {
+  "source": "tabloid-newspaper",
+  "target": "publicize",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Media: tabloid newspapers publicize scandals."
+ },
+ {
+  "source": "tabloid-newspaper",
+  "target": "allegation",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Media: tabloids print allegations."
+ },
+ {
+  "source": "profile",
+  "target": "tabloid-newspaper",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Media: newspapers profile people."
+ },
+ {
+  "source": "dissertation",
+  "target": "campus",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "University: dissertations are written on campus."
+ },
+ {
+  "source": "ivory-tower",
+  "target": "campus",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Academia: \"ivory tower\" refers to the closed world of the university."
+ },
+ {
+  "source": "consultant",
+  "target": "expertise",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Professional services: consultants sell their expertise."
+ },
+ {
+  "source": "terminology",
+  "target": "connotation",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Linguistics: terminology and connotation are both about word meaning."
+ },
+ {
+  "source": "parse",
+  "target": "terminology",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Linguistics: parsing analyses sentences; terminology is a field's vocabulary."
+ },
+ {
+  "source": "condiment",
+  "target": "savory",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Food: condiments make dishes savory (in its food sense; the card records the figurative sense \"interesting\")."
+ },
+ {
+  "source": "simmer",
+  "target": "condiment",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Cooking: simmering a sauce; condiments and seasoning."
+ },
+ {
+  "source": "makeshift",
+  "target": "shanty",
+  "category": "topical",
+  "confidence": 0.55,
+  "explanation": "Housing: shanties are makeshift dwellings."
+ },
+ {
+  "source": "compulsive-gambler",
+  "target": "temperance",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Self-control: temperance is the opposite of a compulsive gambler's lack of restraint."
+ },
+ {
+  "source": "brethren",
+  "target": "mosque",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Religion: brethren (fellow believers) and the mosque as a place of worship."
+ },
+ {
+  "source": "godfather",
+  "target": "brethren",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Kinship words with religious roots: godfather and brethren."
+ },
+ {
+  "source": "betrothed",
+  "target": "fidelity",
+  "category": "topical",
+  "confidence": 0.5,
+  "explanation": "Love and commitment: betrothal and fidelity."
+ },
+ {
+  "source": "betrothed",
+  "target": "lovesick",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Romance: lovesick and betrothed."
+ },
+ {
+  "source": "call-off-the-dogs",
+  "target": "be-all-bark-and-no-bite",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Dog idioms: calling off the dogs; all bark and no bite."
+ },
+ {
+  "source": "douse",
+  "target": "crackling",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Fire: douse (put out a fire) and crackling (burning firewood)."
+ },
+ {
+  "source": "vantage-point",
+  "target": "onlooker",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Observation: an onlooker watches from a vantage point."
+ },
+ {
+  "source": "be-frequented",
+  "target": "clientele",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Business: the clientele are the people who frequent a place."
+ },
+ {
+  "source": "saloon",
+  "target": "patron",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "Hospitality: patrons of a saloon."
+ },
+ {
+  "source": "predate",
+  "target": "annals",
+  "category": "topical",
+  "confidence": 0.45,
+  "explanation": "History: annals record what predates us."
+ },
+ {
+  "source": "lucrative",
+  "target": "pivot-to-doing",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Business strategy: pivoting to more lucrative work."
+ },
+ {
+  "source": "gaunt",
+  "target": "tattered",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Hardship: gaunt faces and tattered clothes are classic descriptions of poverty."
+ },
+ {
+  "source": "incur",
+  "target": "cutback",
+  "category": "topical",
+  "confidence": 0.4,
+  "explanation": "Finance: incurring costs vs cutting back on spending."
+ }
+]

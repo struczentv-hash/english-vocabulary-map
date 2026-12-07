@@ -1,0 +1,2098 @@
+{
+ "_doc": "AI-generated annotation layer, keyed by deck note id. Kept separate from deck data so it can be reviewed, corrected or regenerated without touching the source cards.",
+ "phrasalVerbs": [
+  "1795314179322",
+  "1795314387223",
+  "1795317713053",
+  "1795345292723",
+  "1795435833964",
+  "1795435833968",
+  "1795435833971",
+  "1795435833972",
+  "1795436239174",
+  "1795436239181",
+  "1795484656512",
+  "1795489051036",
+  "1795703837797",
+  "1795734211186",
+  "1795781568883",
+  "1795781879672",
+  "1795781899587",
+  "1795875243495",
+  "1795966426042",
+  "1796132775618",
+  "1796135576550"
+ ],
+ "entries": {
+  "1795313687357": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795313773936": {
+   "topics": [
+    "mind",
+    "language"
+   ]
+  },
+  "1795313819421": {
+   "topics": [
+    "mind",
+    "language"
+   ]
+  },
+  "1795313837895": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795314123105": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795314179322": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795314387223": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795314592638": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795314638191": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795314678240": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795314883913": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795315049252": {
+   "topics": [
+    "description",
+    "feelings"
+   ]
+  },
+  "1795316225372": {
+   "topics": [
+    "society"
+   ],
+   "label": "(somewhere) be frequented (by sb)"
+  },
+  "1795317713053": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795317739025": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795317758862": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795319957693": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795319986029": {
+   "topics": [
+    "health",
+    "feelings"
+   ]
+  },
+  "1795320035922": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795320065153": {
+   "topics": [
+    "work"
+   ],
+   "pos": [
+    "verb"
+   ]
+  },
+  "1795320094420": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795320121627": {
+   "topics": [
+    "work"
+   ],
+   "spelling": "have one's hands full",
+   "note": "The standard idiom is “have (got) one's hands full”."
+  },
+  "1795320154902": {
+   "topics": [
+    "communication",
+    "language"
+   ]
+  },
+  "1795320435260": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795320482798": {
+   "topics": [
+    "character",
+    "communication"
+   ]
+  },
+  "1795321872912": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795322146460": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795322319090": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795322326199": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795323010807": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795323264292": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795324839959": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795325007079": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795325081410": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795325175163": {
+   "topics": [
+    "health",
+    "nature"
+   ],
+   "pos": [
+    "adjective"
+   ],
+   "posNote": "Tagged “noun” in the deck, but “fecal” is normally an adjective (relating to faeces)."
+  },
+  "1795325330622": {
+   "topics": [
+    "feelings",
+    "society"
+   ]
+  },
+  "1795325422049": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795325520803": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795325812117": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795325936137": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795339168615": {
+   "topics": [
+    "feelings"
+   ],
+   "pos": [
+    "verb"
+   ]
+  },
+  "1795339196497": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795339331854": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795339358376": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795339461533": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795339979783": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795340061685": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795340119276": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795341686534": {
+   "topics": [
+    "risk",
+    "health"
+   ]
+  },
+  "1795342062552": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795342408244": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795342606798": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795342906751": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795343110085": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795343357096": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795343454101": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795343589157": {
+   "topics": [
+    "mind"
+   ],
+   "spelling": "vacillate between A and B"
+  },
+  "1795343773244": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795343890924": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795344340614": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795344509341": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795345292717": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795345292718": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795345292719": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795345292720": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795345292721": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795345292722": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795345292723": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795345292724": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795345292725": {
+   "topics": [
+    "description"
+   ],
+   "pos": [
+    "noun",
+    "pronoun"
+   ],
+   "posNote": "Tagged “adjective” in the deck; “naught” is normally a noun/pronoun meaning “nothing”."
+  },
+  "1795345292727": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795345292728": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795345292729": {
+   "topics": [
+    "character",
+    "society"
+   ]
+  },
+  "1795346315358": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795346315359": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795346315360": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795346315361": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795346315362": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795346315363": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795346315364": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315365": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315366": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795346315367": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315368": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315369": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315370": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795346315371": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315372": {
+   "topics": [
+    "knowledge",
+    "nature"
+   ]
+  },
+  "1795346315373": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795346315374": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795346315375": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795346315376": {
+   "topics": [
+    "knowledge",
+    "work"
+   ]
+  },
+  "1795346315377": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833959": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795435833963": {
+   "topics": [
+    "work",
+    "communication"
+   ]
+  },
+  "1795435833964": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833965": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795435833966": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833967": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833968": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795435833969": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833970": {
+   "topics": [
+    "society",
+    "communication"
+   ]
+  },
+  "1795435833971": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795435833972": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833973": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795435833974": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795435833975": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833976": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795435833977": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795435833978": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795435833979": {
+   "topics": [
+    "language",
+    "knowledge"
+   ]
+  },
+  "1795435833980": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833981": {
+   "topics": [
+    "language",
+    "knowledge"
+   ]
+  },
+  "1795435833982": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833983": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833984": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795435833985": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833986": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795435833987": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795435833988": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833989": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795435833990": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795435833991": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833992": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795435833993": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1795435833994": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795435833995": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833996": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795435833997": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795436239172": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795436239174": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795436239175": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795436239176": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795436239177": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795436239178": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795436239179": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795436239180": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795436239181": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795436239182": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795437809957": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795438000671": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795438952184": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795484004702": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795484208598": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795484559144": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795484656512": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795484852460": {
+   "topics": [
+    "language",
+    "communication"
+   ]
+  },
+  "1795485139096": {
+   "topics": [
+    "character",
+    "history"
+   ]
+  },
+  "1795485468019": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795485623186": {
+   "topics": [
+    "arts",
+    "history"
+   ]
+  },
+  "1795485712110": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795485916184": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795486149935": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795486392970": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795486455067": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795486623609": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795486642380": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795487013871": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795487807072": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795487886173": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795487933773": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1795488087485": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795488768979": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795488915984": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795488960184": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795489051036": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795489214044": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795489375624": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795489485528": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795489605022": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795489786730": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795489970778": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795490108927": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795490125475": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795490534483": {
+   "topics": [
+    "nature"
+   ],
+   "pos": [
+    "noun"
+   ],
+   "posNote": "Tagged “verb” in the deck; the meaning recorded (sắc tố) is the noun sense."
+  },
+  "1795490737172": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795490983126": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795495038378": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795497100259": {
+   "topics": [
+    "feelings"
+   ],
+   "spelling": "be desirous of doing sth/sth"
+  },
+  "1795497811540": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795498006566": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795498131194": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795498229192": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795512208138": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795512430651": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795512729984": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795526503086": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795526699789": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795526966598": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795527224204": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795527435996": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795527643285": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795613921256": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795614745608": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795615092954": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795615219625": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795615533080": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795615649757": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795615870802": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795615928794": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795616022485": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795616161126": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795616997097": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795617545707": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795617935241": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795618187043": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795648013556": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795648046991": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795648458579": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795648523381": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795648616624": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795701212159": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1795701478478": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795701583059": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795701690048": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795701803505": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795702541080": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795702642331": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795703679260": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795703774285": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795703837797": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795703916865": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795704206921": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795704316189": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795704566681": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795704665522": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795704767190": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795704840305": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795705100037": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795705127392": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795705262980": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795705401002": {
+   "topics": [
+    "description"
+   ],
+   "spelling": "tantalizing"
+  },
+  "1795705493096": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795705877201": {
+   "topics": [
+    "character",
+    "history"
+   ]
+  },
+  "1795733899905": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795733941542": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795734132140": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795734211171": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795734211172": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795734211173": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795734211174": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1795734211175": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795734211176": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795734211177": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795734211178": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795734211179": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795734211180": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795734211181": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795734211182": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795734211183": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795734211184": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795734211185": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795734211186": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1795734211187": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795734211188": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795734211189": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795780960582": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795780998157": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795781215068": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795781568883": {
+   "topics": [
+    "communication"
+   ]
+  },
+  "1795781879672": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795781899587": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795781985707": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795782117492": {
+   "topics": [
+    "language",
+    "risk"
+   ]
+  },
+  "1795782270055": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795782454220": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795782509960": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795782554522": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795782725865": {
+   "topics": [
+    "society"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "posNote": "Tagged “noun phrase” in the deck; “mingle” is a verb."
+  },
+  "1795824108906": {
+   "topics": [
+    "mind"
+   ],
+   "spelling": "be preoccupied with sth"
+  },
+  "1795824184788": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1795824290906": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795824448546": {
+   "topics": [
+    "society"
+   ],
+   "spelling": "intolerance"
+  },
+  "1795824681422": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1795824808814": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795825122595": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795847697153": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795848124536": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1795871872690": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795875056799": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795875243495": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795875595110": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795876032541": {
+   "topics": [
+    "society",
+    "health"
+   ]
+  },
+  "1795876640837": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795877024982": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795877124691": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795877461468": {
+   "topics": [
+    "language"
+   ]
+  },
+  "1795877608692": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795877726262": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795877884666": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1795878060761": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1795966215140": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795966279697": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795966340657": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1795966426042": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1795966485491": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1795966527606": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795966540184": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1795966608094": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1795966750539": {
+   "topics": [
+    "knowledge",
+    "nature"
+   ]
+  },
+  "1795966762638": {
+   "topics": [
+    "knowledge",
+    "nature"
+   ]
+  },
+  "1795967072190": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796017494666": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1796017540899": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1796017600544": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1796035125807": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796038695454": {
+   "topics": [
+    "work",
+    "history"
+   ]
+  },
+  "1796038746192": {
+   "topics": [
+    "history",
+    "health"
+   ]
+  },
+  "1796040119592": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796040541161": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796040822827": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796040974798": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1796041065795": {
+   "topics": [
+    "work"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "posNote": "Tagged “adjective” and “verb” in the deck; this use of “commission” is a verb.",
+   "label": "commission sb (to do sth)",
+   "type": "word"
+  },
+  "1796041150066": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796044220181": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796044438633": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1796044533466": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796044618841": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1796044689429": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796044880898": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796044953416": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796045041385": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796045658632": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796079559861": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796079685621": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796079862400": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796079912249": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796079967532": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796080043384": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796132775618": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1796132984414": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1796134321248": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796134872271": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796135351020": {
+   "topics": [
+    "work"
+   ]
+  },
+  "1796135576550": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1796135699458": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1796135880432": {
+   "topics": [
+    "history"
+   ],
+   "pos": [
+    "verb"
+   ]
+  },
+  "1796136174193": {
+   "topics": [
+    "work"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "type": "idiom"
+  },
+  "1796136268173": {
+   "topics": [
+    "character"
+   ],
+   "pos": [
+    "adjective"
+   ]
+  },
+  "1796136630632": {
+   "topics": [
+    "risk"
+   ],
+   "pos": [
+    "verb"
+   ],
+   "type": "idiom"
+  },
+  "1796136893100": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1796136960617": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796137001454": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1796137050982": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796137202530": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796137224829": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796137391925": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796137639833": {
+   "topics": [
+    "description"
+   ],
+   "label": "waft (sth)",
+   "type": "word"
+  },
+  "1796137730314": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796137772071": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796204304438": {
+   "topics": [
+    "feelings"
+   ],
+   "pos": [
+    "adjective"
+   ]
+  },
+  "1796204860065": {
+   "topics": [
+    "feelings"
+   ],
+   "pos": [
+    "adjective"
+   ]
+  },
+  "1796204979683": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1796205072646": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1796205153993": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1796205213249": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1796205319422": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796215058771": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1796215114281": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796215683146": {
+   "topics": [
+    "nature"
+   ]
+  },
+  "1796215728186": {
+   "topics": [
+    "feelings"
+   ]
+  },
+  "1796216343938": {
+   "topics": [
+    "arts"
+   ]
+  },
+  "1796216458687": {
+   "topics": [
+    "mind"
+   ]
+  },
+  "1796216551867": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796216587930": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796216660819": {
+   "topics": [
+    "risk"
+   ]
+  },
+  "1796217030598": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796217157893": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1796218315522": {
+   "topics": [
+    "description"
+   ],
+   "pos": [
+    "noun"
+   ]
+  },
+  "1796218371020": {
+   "topics": [
+    "arts"
+   ],
+   "pos": [
+    "noun"
+   ]
+  },
+  "1796218507301": {
+   "topics": [
+    "feelings"
+   ],
+   "pos": [
+    "adjective"
+   ]
+  },
+  "1796218625357": {
+   "topics": [
+    "character"
+   ],
+   "pos": [
+    "adjective"
+   ]
+  },
+  "1796308108674": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796309568766": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1796309631195": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796309718403": {
+   "topics": [
+    "knowledge"
+   ]
+  },
+  "1796339902982": {
+   "topics": [
+    "character"
+   ]
+  },
+  "1796340192444": {
+   "topics": [
+    "description"
+   ],
+   "pos": [
+    "adverb"
+   ],
+   "posNote": "Tagged “adjective” in the deck; “extensively” is an adverb (as the card front notes)."
+  },
+  "1796384554934": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796384601484": {
+   "topics": [
+    "history"
+   ]
+  },
+  "1796384800792": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796387064142": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796387111577": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796387305770": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796388031564": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796388166634": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796388896710": {
+   "topics": [
+    "health"
+   ],
+   "spelling": "enamel"
+  },
+  "1796389040941": {
+   "topics": [
+    "description"
+   ]
+  },
+  "1796389058464": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796389357527": {
+   "topics": [
+    "society"
+   ]
+  },
+  "1796389548950": {
+   "topics": [
+    "health"
+   ]
+  },
+  "1796390318709": {
+   "topics": [
+    "mind"
+   ],
+   "pos": [
+    "noun"
+   ]
+  },
+  "1796429924936": {
+   "topics": [
+    "communication"
+   ]
+  }
+ }
+}
